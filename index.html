@@ -209,7 +209,25 @@
     padding-top: 26px;
     animation: fadeUp .8s 2.6s ease-out both;
   }
+  .sign {
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 16px;
+  }
+  .sign .clip {
+    flex: 0 0 auto;
+    width: clamp(96px, 28vw, 150px);
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+    background: var(--line);
+    box-shadow: 0 10px 24px -12px rgba(43, 33, 64, 0.5);
+    transform: rotate(2deg);
+  }
   .sign .hand {
+    flex: 1 1 auto;
+    min-width: 0;
     font-family: var(--f-hand);
     font-size: 30px;
     line-height: 1.1;
@@ -305,7 +323,9 @@
   <p class="closing">All the best for the future, and always know <em>you have a friend.</em></p>
 
   <div class="sign">
-    <p class="hand"><small>In case I don't see you: good morning, good evening and goodnight. Take care , Khayal Rakhe , and just Enjoy and Smile , bas khushi khushi jio , Pizaa udhar rha </small>Omer Ahmed</p>  </div>
+    <p class="hand"><small>In case I don't see you: good morning, good evening and goodnight. Take care , Khayal Rakhe , and just Enjoy and Smile , bas khushi khushi jio , Pizaa udhar rha </small>Omer Ahmed</p>
+    <video class="clip" src="gif.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+  </div>
 </main>
 
 <script>

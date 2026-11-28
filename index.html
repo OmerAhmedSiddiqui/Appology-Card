@@ -254,6 +254,28 @@
     animation: fadeUp .8s 2.5s ease-out both;
   }
   .closing em { color: var(--rose); font-style: italic; font-weight: 600; }
+  .closing-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 24px;
+  }
+  .closing-row .closing { flex: 1 1 auto; min-width: 0; margin: 0; }
+  .sticker {
+    flex: 0 0 auto;
+    width: clamp(120px, 34vw, 180px);
+    max-width: 45%;
+    height: auto;
+    transform: rotate(-7deg);
+    filter: drop-shadow(0 8px 14px rgba(43, 33, 64, 0.28));
+    animation: stickerPop .6s 2.7s cubic-bezier(.2,1.6,.4,1) backwards;
+    transition: transform .25s ease;
+  }
+  .sticker:hover { transform: rotate(3deg) scale(1.06); }
+  @keyframes stickerPop {
+    from { transform: rotate(-25deg) scale(.4); opacity: .3; }
+    to { transform: rotate(-7deg) scale(1); opacity: 1; }
+  }
   .heart {
     width: 34px; height: 34px;
     color: var(--rose);
@@ -320,7 +342,10 @@
     </li>
   </ul>
 
-  <p class="closing">All the best for the future, and always know <em>you have a friend.</em></p>
+  <div class="closing-row">
+    <p class="closing">All the best for the future, and always know <em>you have a friend.</em></p>
+    <img class="sticker" src="sticker.png" alt="Sticker: Tuition wali baji after getting fees" width="512" height="512">
+  </div>
 
   <div class="sign">
     <p class="hand"><small>In case I don't see you: good morning, good evening and goodnight. Take care , Khayal Rakhe , and just Enjoy and Smile , bas khushi khushi jio , Pizaa udhar rha </small>Omer Ahmed</p>

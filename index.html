@@ -1,5 +1,10 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1a1433">
 <title>I'm Sorry, Friend</title>
-<meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,300;1,9..144,600&family=Outfit:wght@300;400;500&family=Caveat:wght@500&display=swap">
@@ -20,9 +25,15 @@
     color-scheme: dark;
   }
   * { box-sizing: border-box; }
-  html, body { min-height: 100%; }
+  html {
+    min-height: 100%;
+    background: var(--sky-top);
+    overflow-x: clip;
+  }
   body {
     margin: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
     background: var(--sky-top);
     background-image: radial-gradient(120% 80% at 50% 110%, var(--sky-low) 0%, var(--sky-top) 70%);
     background-attachment: fixed;
@@ -32,10 +43,11 @@
     line-height: 1.6;
     padding-left: max(16px, env(safe-area-inset-left, 0px));
     padding-right: max(16px, env(safe-area-inset-right, 0px));
-    padding-block: 48px 64px;
+    padding-top: calc(48px + env(safe-area-inset-top, 0px));
+    padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+    align-items: flex-start;
     display: flex;
     justify-content: center;
-    overflow-x: hidden;
   }
   #sky {
     position: fixed;
@@ -241,6 +253,8 @@
     *, *::before, *::after { animation: none !important; transition: none !important; }
   }
 </style>
+</head>
+<body>
 
 <canvas id="sky" aria-hidden="true"></canvas>
 
@@ -436,3 +450,5 @@
 
 })();
 </script>
+</body>
+</html>
